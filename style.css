@@ -1,0 +1,23 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 20px;
+  background-color:whitesmoke; 
+}
+h1 {
+    text-align: center;
+}
+section {
+    background: yellow;
+    padding: 15 px;
+    margin: 15px;
+    border-radius: 10px;
+
+}
+input {
+    margin: 5px;
+    padding: 7px;
+}
+button{
+    padding: 8px 12px;
+    cursor: pointer;
+}
